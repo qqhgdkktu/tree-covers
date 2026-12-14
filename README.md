@@ -1,5 +1,9 @@
 # SubsetConnectivity and the covering number of a phylogenetic star
 
+> **[Current version · Актуальная версия](https://github.com/qqhgdkktu/codex-tasks/tree/main/tasks/tree-covers)**
+>
+> The project has moved to `codex-tasks/tasks/tree-covers`. The original files remain available here for existing citations and links.
+
 **Mikita Aharodni** · Research preprint · 12 December 2026
 
 [English PDF](docs/tree-covers-en.pdf) · [LaTeX](docs/tree-covers-en.tex) · [Read online](proof/proof.md) · [Препринт на русском, PDF](docs/tree-covers.pdf) · [Word](docs/tree-covers.docx) · [Русский текст с проверками](proof/ru/README.md) · [Lean 4](lean/README.md) · [Finite search](search/README.md)
